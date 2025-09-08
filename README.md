@@ -1,4 +1,4 @@
-# Assignment 2: Synchronization
+# Operating System Assignment 2: Synchronization
 
 ## Overview
 **Assignment 2** of the Operating Systems course (Spring 2025, Ben-Gurion University).  
